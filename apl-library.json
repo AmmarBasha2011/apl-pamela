@@ -1,20 +1,20 @@
 {
-  "name": "pamela",
-  "package": "pamela",
-  "version": "1.0.0",
-  "title": "مكتبة pamela — مكتبة pamela للغة APL للغة APL",
-  "description": "مكتبة pamela للغة APL. كلمات عربية للغة APL تلف حزمة pamela.",
-  "entry": "pamela_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pamela"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pamela"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pamela"
+ "name": "pamela",
+ "package": "pamela",
+ "version": "1.0.0",
+ "title": "مكتبة pamela للغة APL",
+ "description": "مكتبة pamela للغة APL. كلمات عربية للغة APL تلف حزمة pamela.",
+ "entry": "pamela_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pamela"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pamela"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pamela"
 }
